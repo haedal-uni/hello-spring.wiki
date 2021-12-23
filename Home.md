@@ -26,4 +26,5 @@ Welcome to the hello-spring wiki!
 
 ### 2021.12.23
 **branch**      
-- feature/week05_06 `update`
+- feature/week05 `delete`
+- feature/week06 `create`
