@@ -35,3 +35,8 @@ Welcome to the hello-spring wiki!
 **branch**      
 - feature/week06 `delete`
 - feature/week07 `create`
+
+<br>
+
+### 2021.12.29
+모든 강의 수강 완료!
